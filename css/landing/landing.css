@@ -1,0 +1,22 @@
+/* import base Styles */
+@import url("./base/variables.css");
+@import url("./base/reset.css");
+@import url("./base/base.css");
+/* import layout Styles */
+@import url("./layout/header.css");
+@import url("./layout/navbar.css");
+@import url("./layout/footer.css");
+/* import component Styles */
+@import url("./components/hero.css");
+@import url("./components/history.css");
+@import url("./components/features.css");
+@import url("./components/previews.css");
+@import url("./components/developer.css");
+@import url("./components/cta.css");
+/* import modal Styles */
+@import url("./modals/main.css");
+@import url("./modals/modal.css");
+/* import responsive Styles */
+@import url("./responsive/mobile.css");
+@import url("./responsive/tablet.css");
+@import url("./responsive/desktop.css");

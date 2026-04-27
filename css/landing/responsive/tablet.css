@@ -1,0 +1,355 @@
+/*==============================
+  Tablet Responsive layout Styles
+==============================*/
+
+/* Tablet Styles Header */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .site-header {
+        padding: 16px 0;
+    }
+
+    .header-container {
+        gap: 16px;
+    }
+
+    .logo-header {
+        height: 50px;
+    }
+}
+/* Tablet Styles navbar */
+@media (min-width: 768px) and (max-width: 920px) {
+    .mobile-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 84px;
+        left: 16px;
+        right: 16px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 18px;
+        background: rgba(255, 255, 255, 0.96);
+        border: 1px solid rgba(20, 33, 26, 0.08);
+        border-radius: 24px;
+        box-shadow: var(--shadow-lg);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li,
+    .nav-links a,
+    .nav-links .btn-nav {
+        width: 100%;
+    }
+}
+/* Tablet Styles footer */
+
+@media (min-width: 768px) and (max-width: 920px) {
+    .site-footer {
+        padding: 20px 0 34px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+    }
+
+    .logo-footer {
+        height: 50px;
+    }
+
+    .social-links a {
+        width: 40px;
+        height: 40px;
+    }
+
+    .copyright {
+        margin-top: 26px;
+        text-align: center;
+    }
+}
+
+/*==============================
+  Tablet Responsive components Styles
+==============================*/
+
+/* Tablet Styles hero */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .hero {
+        padding-top: 36px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text h1 {
+        max-width: none;
+    }
+
+    .hero-metrics {
+        grid-template-columns: 1fr;
+    }
+
+    .note-top,
+    .note-bottom {
+        position: static;
+        width: 100%;
+        margin-top: 16px;
+    }
+
+    .hero-description {
+        font-size: 1.05rem;
+    }
+
+    .cta-buttons {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .hero-highlights {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .hero-image-frame img {
+        min-height: 300px;
+    }
+}
+
+/* Tablet Styles history */
+@media (min-width: 768px) and (max-width: 920px) {
+    .history-content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .history-card,
+    .history-timeline {
+        padding: 24px;
+    }
+
+    .history-image img {
+        min-height: auto;
+        max-height: 420px;
+    }
+}
+
+/* Tablet Styles features */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .features-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .feature-card {
+        padding: 26px;
+    }
+
+    .feature-icon {
+        width: 55px;
+        height: 55px;
+    }
+}
+/* Tablet Styles previews */
+@media (min-width: 768px) and (max-width: 920px) {
+    .preview-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .preview-large img {
+        min-height: auto;
+    }
+
+    .example-header {
+        padding: 14px 16px;
+    }
+
+    .example-benefits {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .example-benefits article {
+        padding: 20px;
+    }
+}
+/* Tablet Styles cta */
+@media (min-width: 768px) and (max-width: 860px) {
+    .cta-container {
+        grid-template-columns: 1fr;
+        padding: 32px;
+        gap: 22px;
+    }
+
+    .cta-actions {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+
+    .cta-copy p {
+        max-width: 100%;
+    }
+}
+/* Tablet Styles developer */
+@media (min-width: 768px) and (max-width: 920px) {
+    .developer-content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .developer-image img {
+        min-height: auto;
+        max-height: 480px;
+    }
+
+    .developer-copy {
+        max-width: 100%;
+    }
+
+    .developer-card {
+        grid-template-columns: 112px 1fr;
+        gap: 16px;
+        text-align: left;
+    }
+
+    .developer-card img {
+        width: 112px;
+        height: 112px;
+    }
+}
+
+/*==============================
+  Tablet Responsive modals Styles
+==============================*/
+/* Estilos para o modal de pré-cadastro */
+@media (min-width: 768px) and (max-width: 920px) {
+    #pre-cadastro.show-modal {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #pre-cadastro.show-modal > div {
+        flex: 1;
+        background: var(--surface);
+        border-radius: var(--radius-md);
+        padding: 2rem;
+        position: relative;
+    }
+
+    #pre-cadastro.show-modal .modal-close {
+        background: var(--surface-muted);
+        border: none;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-soft);
+        cursor: pointer;
+        transition: all var(--transition);
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        z-index: 10;
+    }
+
+    #pre-cadastro.show-modal .modal-close:hover {
+        background: var(--line);
+        color: var(--text);
+        transform: scale(1.05);
+    }
+
+    #pre-cadastro.show-modal .modal-close i {
+        font-size: 1.25rem;
+        pointer-events: none;
+    }
+
+    #pre-cadastro.show-modal h2 {
+        font-size: 1.75rem;
+        font-weight: 600;
+        color: var(--text);
+        margin-top: 0;
+        margin-bottom: 0.75rem;
+        letter-spacing: -0.02em;
+    }
+
+    #pre-cadastro.show-modal p {
+        color: var(--text-soft);
+        line-height: 1.5;
+        margin-bottom: 1.75rem;
+    }
+
+    #pre-cadastro.show-modal form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    #pre-cadastro.show-modal label {
+        font-weight: 500;
+        color: var(--text);
+        font-size: 0.875rem;
+        letter-spacing: 0.01em;
+    }
+
+    #pre-cadastro.show-modal input {
+        width: 100%;
+        padding: 0.875rem 1rem;
+        background-color: var(--surface-muted);
+        border: 1px solid var(--line);
+        border-radius: var(--radius-sm);
+        font-size: 1rem;
+        color: var(--text);
+        transition: all var(--transition);
+        box-sizing: border-box;
+    }
+
+    #pre-cadastro.show-modal input:focus {
+        outline: none;
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 3px rgba(35, 106, 59, 0.1);
+        background-color: var(--surface);
+    }
+
+    #pre-cadastro.show-modal input::placeholder {
+        color: var(--text-soft);
+        opacity: 0.6;
+    }
+
+    #pre-cadastro.show-modal .btn-primary {
+        background-color: var(--primary-color);
+        color: var(--text-inverse);
+        padding: 0.875rem 1.5rem;
+        border: none;
+        border-radius: var(--radius-sm);
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all var(--transition);
+        margin-top: 0.5rem;
+        width: 100%;
+        text-align: center;
+    }
+
+    #pre-cadastro.show-modal .btn-primary:hover {
+        background-color: var(--primary-dark);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-sm);
+    }
+
+    #pre-cadastro.show-modal .btn-primary:active {
+        transform: translateY(0);
+    }
+}

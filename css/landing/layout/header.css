@@ -1,0 +1,26 @@
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 18px 0;
+    backdrop-filter: blur(18px);
+    background: rgba(248, 251, 248, 0.78);
+    border-bottom: 1px solid rgba(20, 33, 26, 0.06);
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo-header {
+    width: auto;
+    height: 58px;
+}

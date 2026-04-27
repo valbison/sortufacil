@@ -1,0 +1,80 @@
+.developer-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(330px, 0.82fr);
+    gap: 28px;
+    align-items: center;
+}
+
+.developer-copy {
+    max-width: 640px;
+}
+
+.developer-copy h2 {
+    margin-bottom: 18px;
+}
+
+.developer-copy p + p {
+    margin-top: 12px;
+}
+
+.developer-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.skill {
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 0 16px;
+    border-radius: 999px;
+    background: var(--surface-muted);
+    color: var(--primary-dark);
+    border: 1px solid rgba(35, 106, 59, 0.12);
+    font-weight: 700;
+}
+
+.developer-visual {
+    display: grid;
+    gap: 18px;
+}
+
+.developer-image {
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+
+.developer-image img {
+    width: 100%;
+    min-height: 420px;
+    object-fit: cover;
+}
+
+.developer-card {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    gap: 16px;
+    align-items: center;
+    padding: 18px;
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    border: 1px solid rgba(20, 33, 26, 0.08);
+    box-shadow: var(--shadow-sm);
+}
+
+.developer-card img {
+    width: 112px;
+    height: 112px;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+.developer-card strong {
+    display: block;
+    margin-bottom: 6px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.2rem;
+}

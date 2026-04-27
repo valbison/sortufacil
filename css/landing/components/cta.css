@@ -1,0 +1,33 @@
+.cta {
+    color: var(--text-inverse);
+}
+
+.cta-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 24px;
+    padding: 42px;
+    border-radius: 36px;
+    background:
+        radial-gradient(circle at top right, rgba(245, 158, 11, 0.18), transparent 24%),
+        linear-gradient(135deg, #102419 0%, #1b4d31 100%);
+    box-shadow: var(--shadow-lg);
+}
+
+.cta-copy h2,
+.cta-copy p {
+    color: var(--text-inverse);
+}
+
+.cta-copy p {
+    max-width: 60ch;
+    opacity: 0.8;
+}
+
+.cta-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: min(290px, 100%);
+}

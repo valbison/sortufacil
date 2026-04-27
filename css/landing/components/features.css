@@ -1,0 +1,46 @@
+.features {
+    background: linear-gradient(180deg, rgba(223, 240, 227, 0.44), rgba(255, 255, 255, 0));
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.feature-card {
+    padding: 28px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(20, 33, 26, 0.08);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(35, 106, 59, 0.16);
+}
+
+.feature-card-accent {
+    background: linear-gradient(180deg, #f8fcf9 0%, #edf7ef 100%);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--surface-strong), var(--primary-dark));
+    color: var(--text-inverse);
+    font-size: 1.2rem;
+    box-shadow: 0 16px 28px rgba(15, 23, 32, 0.16);
+}
+
+.feature-card p {
+    margin-top: 10px;
+}
