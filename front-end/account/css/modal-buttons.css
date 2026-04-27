@@ -1,0 +1,46 @@
+/* Botões */
+.btn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    text-align: center;
+    min-width: 140px;
+    letter-spacing: 0.5px;
+    margin: 10px;
+}
+
+.btn-login {
+    background: linear-gradient(135deg, var(--verde-principal), var(--verde-escuro));
+    color: var(--cor-branco);
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.btn-login:hover {
+    background: linear-gradient(135deg, var(--verde-claro), var(--verde-principal));
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(76, 175, 80, 0.4);
+}
+
+.btn-ver-perfil{
+    background: linear-gradient(135deg, var(--verde-claro), var(--verde-principal));
+    color: var(--cor-branco);
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.3);
+}
+
+.btn-sair {
+    background: linear-gradient(135deg, var(--cor-vermelho), #d32f2f);
+    color: var(--cor-branco);
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.2);
+}
+
+.btn-sair:hover {
+    background: linear-gradient(135deg, #ff5252, var(--cor-vermelho));
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 0, 0, 0.3);
+}

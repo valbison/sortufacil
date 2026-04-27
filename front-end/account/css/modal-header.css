@@ -1,0 +1,22 @@
+.modal-header {
+    background: linear-gradient(135deg, var(--verde-escuro), var(--verde-principal));
+    padding: 15px 20px;
+    display: flex;
+    justify-content: flex-end;
+    border-bottom: 2px solid var(--verde-claro);
+}
+
+.modal-close {
+    color: var(--cor-branco);
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    line-height: 1;
+    transition: all 0.3s;
+    padding: 0 10px;
+}
+
+.modal-close:hover {
+    color: var(--verde-claro);
+    transform: scale(1.2);
+}

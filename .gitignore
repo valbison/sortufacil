@@ -1,0 +1,6 @@
+app/backend/vendor
+back-end/vendor
+app/backend/protected
+back-end/protected
+back-end/composer.json
+back-end/composer.lock
