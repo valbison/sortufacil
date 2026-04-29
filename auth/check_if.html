@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <title>Sortu Fácil | Autenticação</title>
+</head>
+<body>
+    <main class="autenticacao">
+        <section class="painel-autenticacao" aria-labelledby="tituloAutenticacao">
+            <div class="painel-apresentacao">
+                <span class="selo-status">Acesso validado</span>
+                <h1 id="tituloAutenticacao">Tudo certo para continuar</h1>
+                <p class="descricao-principal">
+                    Seus dados foram carregados com sucesso. Confira as informacoes ao lado e siga para o painel principal da plataforma.
+                </p>
+
+                <div class="lista-beneficios">
+                    <div class="beneficio">
+                        <strong>Verificacao rapida</strong>
+                        <p>Confirme seus dados antes de entrar na area principal.</p>
+                    </div>
+                    <div class="beneficio">
+                        <strong>Navegacao simples</strong>
+                        <p>Fluxo direto, claro e sem distracoes desnecessarias.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-usuario">
+                <div class="card-topo">
+                    <p class="eyebrow">Dados do usuario</p>
+                    <h2>Confirme suas informacoes</h2>
+                    <p class="texto-apoio">Se estiver tudo correto, avance para a plataforma.</p>
+                </div>
+
+                <div class="grupo-dados">
+                    <div class="linha-dado">
+                        <span class="rotulo">Nome</span>
+                        <span class="valor" id="nomeUsuario">Carregando...</span>
+                    </div>
+
+                    <div class="linha-dado">
+                        <span class="rotulo">E-mail</span>
+                        <span class="valor" id="emailUsuario">Carregando...</span>
+                    </div>
+                </div>
+
+                <div class="acoes">
+                    <a class="botao-primario" href="../app/frontend/home/index.html">Continuar</a>
+                    <p class="rodape-acao">Se precisar, voce pode voltar e revisar os dados informados.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="./js/verificar-sessao.js"></script>
+</body>
+</html>

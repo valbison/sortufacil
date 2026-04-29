@@ -1,0 +1,62 @@
+/* tablet.css - 768px a 1024px */
+@media (min-width: 768px) and (max-width: 1024px) {
+    /* GERAL - layout em coluna */
+    .layout-geral {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+
+    /* LADO ESQUERDO */
+    .lado-esquerdo {
+        width: 100%;
+        padding: 40px;
+        min-height: auto;
+        box-sizing: border-box;
+    }
+
+    /* LADO DIREITO */
+    .lado-direito {
+        width: 100%;
+        padding: 40px 20px;
+        gap: 30px;
+        min-height: auto;
+        justify-content: flex-start;
+        padding-top: 40px;
+    }
+    .box-form {
+        padding: 30px;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    /* AJUSTES PARA TABLETS MENORES (largura <= 768px) */
+    @media (max-width: 768px) {
+        .lado-esquerdo {
+            padding: 30px 20px;
+        }
+        .lado-esquerdo h1 {
+            font-size: 32px;
+        }
+        .lado-esquerdo p {
+            font-size: 16px;
+            max-width: 100%;
+        }
+
+        .lado-direito {
+            padding: 25px 15px;
+            gap: 25px;
+        }
+        .box-form {
+            padding: 22px;
+        }
+        .profile-image-preview {
+            width: 120px;
+            height: 120px;
+        }
+        .profile-image-preview .icon-placeholder {
+            font-size: 32px;
+        }
+    }
+}

@@ -1,97 +1,119 @@
 # 🎯 SortuFácil
 
-Plataforma web desenvolvida para facilitar a **gestão de rifas e jogos online**, tornando o processo mais simples, organizado e interativo.
+Plataforma web desenvolvida com fins educacionais para estudo e simulação de sistemas de gerenciamento de jogos, com foco em organização, automação e experiência do usuário.
 
-🔗 Acesse a versão atual:
-👉 https://sortufacil.free.nf
+📄 Leia também: DISCLAIMER.md
 
+🔗 Acesse a versão atual (demo): 👉 https://sortufacil.free.nf
 
+---
 
 ## 📖 Sobre o projeto
 
-O **SortuFácil** é um projeto pessoal iniciado em **dezembro de 2025**, com o objetivo de resolver um problema comum: a dificuldade na organização e gerenciamento de rifas.
+O **SortuFácil** é um projeto pessoal iniciado em dezembro de 2025, com o objetivo de estudar e aplicar conceitos de desenvolvimento web na prática.
 
-Com o tempo, a ideia evoluiu para algo maior — uma plataforma completa capaz de suportar **múltiplos tipos de jogos**, oferecendo uma experiência mais prática e divertida para os usuários.
+A ideia original surgiu a partir da dificuldade na organização de rifas, evoluindo posteriormente para uma estrutura mais completa de simulação de gerenciamento de jogos.
 
-> ⚠️ Importante: Este projeto **não é uma casa de apostas**.
+Atualmente, o projeto é mantido **exclusivamente para fins educacionais, experimentação técnica e composição de portfólio profissional**.
 
+---
 
+## ⚠️ Aviso Legal
+
+Este projeto **não possui finalidade comercial** e **não deve ser utilizado em produção real**.
+
+Alguns dos modelos de jogos simulados na plataforma (como rifas, bingos e variações semelhantes) podem se enquadrar, de acordo com a legislação brasileira, como jogos de azar ou atividades regulamentadas.
+
+👉 Portanto:
+
+* Este sistema é uma **simulação técnica**, sem valor legal ou financeiro
+* O uso deste código para fins comerciais ou reais é **expressamente proibido**
+* O autor **não se responsabiliza por usos indevidos do código**
+* A utilização indevida pode violar leis brasileiras
+
+⚖️ De acordo com a legislação vigente, o desenvolvimento e uso de sistemas voltados a jogos de azar pode implicar em penalidades legais.
+
+---
 
 ## 🚀 Objetivo
 
-Criar uma plataforma onde o usuário possa:
+O objetivo do projeto é permitir o estudo e implementação de funcionalidades como:
 
-* Criar jogos (rifas, bingos, etc.)
-* Gerenciar participantes
-* Controlar todo o processo do início ao fim
-* Automatizar sorteios
-* Ter uma experiência simples e intuitiva
+* Criação e gerenciamento de sistemas de jogos (simulados)
+* Controle de participantes
+* Automação de sorteios
+* Organização de dados
+* Desenvolvimento de interfaces interativas
 
+---
 
+## 🎮 Jogos simulados
 
-## 🎮 Jogos planejados
+Atualmente, o sistema está sendo desenvolvido com suporte aos seguintes modos:
 
-Atualmente, o projeto está em desenvolvimento com foco nos seguintes jogos:
+* 🎟️ Rifa (simulação)
+* 🔢 Bingo (simulação)
+* 🐾 Bicho+ (variação inspirada no jogo do bicho - simulação)
+* 💰 Leilão
 
-* 🎟️ Rifa
-* 🔢 Bingo
+Novos modos poderão ser adicionados futuramente conforme evolução do projeto.
 
-Novos tipos de jogos poderão ser adicionados futuramente.
-
-
+---
 
 ## ⚙️ Tecnologias utilizadas
 
-O projeto está sendo desenvolvido utilizando:
+* PHP (Back-end)
+* JavaScript (Interatividade)
+* HTML (Estrutura)
+* CSS (Estilização)
 
-* **PHP** (Back-end)
-* **JavaScript** (Interatividade)
-* **HTML** (Estrutura)
-* **CSS** (Estilização)
-
-
+---
 
 ## 🧪 Status do projeto
 
 🚧 Em desenvolvimento
 
-Atualmente o sistema está em fase de testes e implementação de funcionalidades básicas.
-Novas atualizações serão feitas continuamente.
+O sistema está em fase de testes e evolução contínua, com foco em aprendizado e aprimoramento técnico.
 
+---
 
+## 🧾 Modo de uso (importante)
 
-## 📷 Demonstração (em breve)
+A versão disponível online funciona como uma **demo controlada**, com:
 
-<!-- Exemplo de como adicionar imagem -->
+* Acesso limitado
+* Uso restrito a um único usuário
+* Finalidade exclusivamente demonstrativa
 
-<!-- ![Preview do sistema](assets/preview.png) -->
+---
 
-Imagens e demonstrações da plataforma serão adicionadas em breve.
-![Imagem de exemplo](assets/previews/img1.png)
+## 📷 Demonstração
 
+Em breve serão adicionadas imagens e exemplos visuais da plataforma.
 
+---
 
 ## 📡 Atualizações e conteúdo
 
-As novidades do projeto serão compartilhadas através de:
+As atualizações do projeto podem ser acompanhadas através de:
 
-* 📁 Repositório no GitHub
-* 🎥 Canal no YouTube
+📁 GitHub
+🎥 YouTube
 
 👉 Canal: https://www.youtube.com/@val_te_ch
 
-
+---
 
 ## 🧠 Visão futura
 
-O SortuFácil não é apenas um sistema simples de rifas — a proposta é evoluir para uma plataforma completa de gerenciamento de jogos, com:
+O SortuFácil é um projeto voltado para evolução técnica contínua, com foco em:
 
-* Interface moderna
-* Automatizações avançadas
-* Expansão de funcionalidades
-* Melhor experiência do usuário
+* Arquitetura de sistemas web
+* Boas práticas de desenvolvimento
+* Experiência do usuário
+* Escalabilidade de aplicações
 
-
+---
 
 ## 👨‍💻 Autor
 

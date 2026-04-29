@@ -13,6 +13,7 @@
 @import url("./components/previews.css");
 @import url("./components/developer.css");
 @import url("./components/cta.css");
+@import url("./components/warnings.css");
 /* import modal Styles */
 @import url("./modals/main.css");
 @import url("./modals/modal.css");
